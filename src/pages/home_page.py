@@ -11,6 +11,6 @@ WELCOME_SUBTITLE = "请选择左侧功能。"
 class HomePage(ttk.Frame):
     """默认欢迎页。"""
 
-    def __init__(self, parent: ttk.Widget) -> None:
+    def __init__(self, parent) -> None:
         super().__init__(parent)
         build_centered_panel(self, WELCOME_TITLE, WELCOME_SUBTITLE)
